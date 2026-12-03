@@ -38,13 +38,19 @@ html, body, [class*="css"] {
 
 .stApp {
     background:
-        radial-gradient(ellipse at 10% 0%,
-        rgba(147,51,234,0.20), transparent 40%),
-        radial-gradient(ellipse at 90% 15%,
-        rgba(236,72,153,0.15), transparent 35%),
-        linear-gradient(135deg, #100D1C, #171126);
+        radial-gradient(ellipse at 5% 0%,
+        rgba(165, 150, 225, 0.65), transparent 45%),
+        radial-gradient(ellipse at 95% 15%,
+        rgba(140, 130, 210, 0.55), transparent 40%),
+        radial-gradient(ellipse at 50% 100%,
+        rgba(145, 175, 220, 0.60), transparent 50%),
+        linear-gradient(135deg,
+        #BAC8E2 0%,
+        #B9ACD9 30%,
+        #A69BD1 60%,
+        #B8C8E3 100%);
 
-    color: #F8FAFC;
+    color: #292B38;
 }
 
 section[data-testid="stSidebar"] {
